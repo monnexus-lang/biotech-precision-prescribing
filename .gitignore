@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.secrets/
+venv/
+.venv/
+node_modules/
+*.pem
+*.log
+*.zip
+logs/
