@@ -9,3 +9,11 @@ node_modules/
 *.log
 *.zip
 logs/
+
+# Added during public-repo clean-up
+.env.*
+!.env.example
+config/*.local.yaml
+output/
+outputs/
+*.csv

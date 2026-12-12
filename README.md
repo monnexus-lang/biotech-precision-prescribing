@@ -1,6 +1,12 @@
-# Biotech Venture — AI Precision-Prescribing Platform
+# AI Precision-Prescribing Platform (Research Prototype)
 
-An AI-powered clinical decision support system that helps clinicians choose the safest and most effective medication and dose for each patient using genetic and clinical data.
+> **Research prototype only — not medical advice and not for clinical use.**
+> Nothing in this repository is a validated medical device, a prescribing
+> recommendation, or a substitute for clinical judgement, local formularies,
+> or current national guidance. Sample cases are synthetic test scenarios.
+> Do not use this material with real patients.
+
+A prototype clinical decision-support concept that helps clinicians choose the safest and most effective medication and dose for each patient using genetic and clinical data.
 
 ## The Problem
 
@@ -15,7 +21,7 @@ Prescribing is still often based on population averages rather than patient-spec
 
 In NHS-like systems, this is magnified by workforce pressure, limited appointment time, and long waiting pathways.
 
-## Our Solution
+## Proposed approach
 
 An AI **decision layer** for precision prescribing:
 
@@ -35,8 +41,6 @@ An AI **decision layer** for precision prescribing:
 | Data Schema | Patient, medication, interaction, and recommendation data models |
 | Output Schema | Clinician-facing recommendation format with confidence scores |
 | Clinical Cases | 6 sample patient scenarios with expected engine behaviour |
-| NHS Adoption | Pilot proposal templates, validation evidence strategy, GTM plan |
-| Candidate Scoring | Ranking system for pilot site selection across NHS trusts |
 
 ## Tech Stack
 
@@ -52,14 +56,8 @@ An AI **decision layer** for precision prescribing:
 | `mvp_medication_universe_and_rule_tables.md` | Drug interaction rules |
 | `recommendation_engine_logic_map.md` | Clinical reasoning flow |
 | `validation_evidence_strategy_doc.md` | Clinical validation plan |
-| `go_to_market_nhs_adoption_strategy_doc.md` | NHS GTM strategy |
 | `sample_patient_cases.md` | Test scenarios |
 
-## Author
+## Licence
 
-**Moses Jajjari** — MBBS graduate, MPH candidate, AI engineer  
-[github.com/monnexus-lang](https://github.com/monnexus-lang)
-
-## License
-
-MIT
+MIT — see `LICENSE`.
